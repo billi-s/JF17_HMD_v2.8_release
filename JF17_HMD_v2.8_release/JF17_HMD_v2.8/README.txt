@@ -49,10 +49,4 @@ WHAT IS IN THIS PACKAGE
  3_Edit_Export_lua\                         the few lines to add to Export.lua
  OPTIONAL_hand_edit_instead\                add the HMD to your own device_init.lua by hand (if your JF-17 version differs)
 
-CHANGES IN v2.8
- - Switch-on: F-16 style flicker from very dim to full brightness. Start-up messages removed.
- - Radar lock box stays on the aircraft while you look around; shows range only.
- - Pointing line for an off-screen locked aircraft; incoming missiles are shown only by MSL LCH.
- - Aircraft heading at the top, separate from the head heading scale.
- - Aiming cross drawn thicker so it stays visible when zoomed out.
- - Lock and steerpoint directions are measured from the head camera (no close-range offset).
+
