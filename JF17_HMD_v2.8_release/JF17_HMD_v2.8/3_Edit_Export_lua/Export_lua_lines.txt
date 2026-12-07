@@ -1,0 +1,25 @@
+FILE:  C:\Users\<your name>\Saved Games\DCS\Scripts\Export.lua
+(DCS.openbeta users: ...\Saved Games\DCS.openbeta\Scripts\Export.lua)
+(back it up first - see INSTALL_GUIDE.txt, step 1)
+
+If Export.lua does not exist, create a new plain-text file with exactly that name.
+If it exists (Tacview, SRS, DCS-BIOS and other tools use it), do NOT delete anything.
+Add these lines at the very END of the file:
+
+--------------------------------------------------------------------
+-- JF-17 Lua HMD
+for _, name in ipairs({ "HMDBridge.lua" }) do
+    pcall(dofile, lfs.writedir() .. [[Scripts\]] .. name)
+end
+--------------------------------------------------------------------
+
+For example, a file that already loads Tacview ends up like this:
+
+        local Tacviewlfs=require('lfs');dofile(Tacviewlfs.writedir()..'Scripts/TacviewGameExport.lua')
+        -- JF-17 Lua HMD
+        for _, name in ipairs({ "HMDBridge.lua" }) do
+            pcall(dofile, lfs.writedir() .. [[Scripts\]] .. name)
+        end
+
+If you used an older test version of this mod, delete any old line that loads
+HMDProbe.lua - it is not needed any more.
